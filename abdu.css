@@ -15,7 +15,7 @@
     width: 30%;
     gap: 20px;
 }
-.bx2 button{
+.s1{
     width: 40%;
     height: 33px;
     background-color: white;
@@ -108,4 +108,45 @@ section{
 }
 .bx12{
     background-color: #E6E6FC;
+}
+.box4{
+    background-color: #DDEFE8;
+    display: flex;
+    justify-content: start;
+    align-items: center;
+    gap: 200px;
+    padding: 3% 10%;
+}
+.bx13 h1{
+    padding: 5% 0%;
+}
+.s1{
+    width: 40%;
+    height: 33px;
+    background-color: white;
+    border: 1px solid black;
+    color: #57B18A;
+    border-radius: 5px;
+}
+.box5{
+    display: flex;
+    justify-content: start;
+    align-items: center;
+    gap: 100px;
+    margin: 5% 8%;
+}
+.box5 p{
+    padding: 8% 0%;
+}
+.bx15 p{
+    padding: 2% 0%;
+}
+.box6{
+    display: flex;
+    justify-content: start;
+    align-items: center;
+    margin: 1% 8%;
+    gap: 50px;
+    padding: 2% 0%;
+    border-top: 1px solid black;
 }
