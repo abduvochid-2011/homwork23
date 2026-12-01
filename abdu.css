@@ -1,0 +1,48 @@
+*{
+    margin: 0;
+}
+.box1{
+    display: flex;
+    margin: 3% 10%;
+    justify-content: space-between;
+    align-items: center;
+
+}
+.bx2{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 30%;
+    gap: 20px;
+}
+.bx2 button{
+    width: 40%;
+    height: 33px;
+    background-color: white;
+    border: 1px solid black;
+    color: #57B18A;
+    border-radius: 5px;
+}
+.box2{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 3% 0%;
+    gap: 80px;
+    padding: 2%;
+    border-bottom: 1px solid black;
+    border-top: 1px solid black;
+} 
+.box3{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 80px;
+}
+.bx3 p{
+    padding: 5% 0%;
+}
+.bx3 h1{
+    padding: 2% 0%;
+    font-size: 50px;
+}
