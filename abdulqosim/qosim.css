@@ -145,3 +145,21 @@ section{
 .salom20 img{
     margin-top: 30px;
 }
+.salom21{
+    margin-left: 100px;
+    margin-top: 20px;
+}
+.salom21 p{
+    margin-top: 30px;
+}
+.salom23{
+    margin-top: 100px;
+    display: flex;
+    gap: 100px;
+    padding: 30px;
+    background-color: #DDEFE8;
+    color: #3F3E42;
+}
+.salom22{
+    margin-left: 200px;
+}
