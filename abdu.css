@@ -156,11 +156,12 @@ section{
     padding: 40px;
     display: grid;
     grid-template-columns: repeat(4, 1fr);
-    grid-template-rows: 250px 250px;
+    grid-template-rows: 250px 300px;
     gap: 20px;
 }
 .divv h2{
     color: white;
+    padding: 2% 0;
 }
 .divv p{
     color: gray;
@@ -178,6 +179,7 @@ section{
 }
 .div2 {
     background-color: #49556B;
+    grid-column: span 1;
 }
 .div3 {
     background-color: white;
@@ -185,6 +187,7 @@ section{
 }
 .div4 {
     background-color: white;
+    grid-column: span 1;
 }
 .div5 {
     background-color: #19212E;
