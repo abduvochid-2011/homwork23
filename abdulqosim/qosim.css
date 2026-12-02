@@ -84,3 +84,23 @@ section{
     margin-top: 100px;
     display: flex;
 }
+.salom14{
+    color: #3F3E42;
+    text-align: center;
+    width: 500px;
+    padding: 30px;
+    background-color: #E6E6FC;
+}
+.salom15{
+    color: #3F3E42;
+    text-align: center;
+    width: 500px;
+    padding: 30px;
+    background-color: #FFE3D8;
+}
+.salom14 img{
+    margin-top: 50px;
+}
+.salom15 img{
+    margin-top: 50px;
+}
