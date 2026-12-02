@@ -32,3 +32,38 @@ section{
     gap: 50px;
     color: grey;
 }
+.salom6{
+    display: flex;
+    margin-left: 200px;
+    margin-top: 100px;
+}
+.salom7{
+    margin-top: 50px;
+    font-size: 20px;
+    color: grey;
+}
+.salom10{
+    width: 400px;
+    padding: 30px;
+    background-color: #FFE3D8;
+}
+.salom10 h2{
+    color: #3F3E42;
+    text-align: center;
+}
+.salom11{
+    width: 400px;
+    padding: 30px;
+    background-color: #DDEFE8;
+}
+.salom11 h2{
+    color: #3F3E42;
+    text-align: center;
+}
+.salom9{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 50px;
+    gap: 50px;
+}
