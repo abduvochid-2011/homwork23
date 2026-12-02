@@ -1,0 +1,22 @@
+*{
+    margin: 0;
+}
+header{
+    display: flex;
+    margin-left: 300px;
+}
+.salom{
+    gap: 30px;
+    justify-content: center;
+    align-items: center;
+    display: flex;
+    margin-left: 300px;
+}
+.salom2{
+    padding: 10px 40px;
+    background-color: white;
+    color: #79C1A1;
+}
+.salom3{
+    color: grey;
+}
