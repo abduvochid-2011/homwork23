@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="styl.css">
+</head>
+<body>
+    <div class="salom1">
+       <img src="./Logo (8).png" alt="">
+       <h2>+7 (495) 115-50-95</h2>
+      <button class="salom2">Личный кабинет</button>
+    </div>
+    <div class="salom3">
+       <h2>О компании</h2>
+       <h2>Услуги</h2>
+       <h2>Тарифы</h2>
+       <h2>Способы погашения</h2>
+       <h2>Документы</h2>
+       <h2>Ответы на вопросы</h2>
+       <h2>Контакты</h2>  
+    </div>
+    <div class="salom4">
+        <h1 class="salom6">О компании</h1>
+        <p class="salom7">Наша компания  «Креатив» <br> предлагает  услуги по микрофинансированию, <br> основанные на международных стандартах работы <br> с клиентами.</p>
+         <p class="salom7">Наша компания  «Креатив» <br> предлагает  услуги по микрофинансированию, <br> основанные на международных стандартах работы <br> с клиентами.</p>
+         
+    </div>
+        <img class="salom8" src="./bussiness-people-working-team-office-removebg-preview 2.png" alt="">
+    <div class="salom11">
+        <div class="salom9">
+            <h2>Наши условия максимально просты  <br> и не предусматривают дополнительных <br> платежей  и комиссий</h2>
+            <img class="salom" src="./Puzzle 1.png" alt="">
+        </div>
+        <div class="salom10">
+            <h2>Несколько вариантов получения <br> и возврата займа. Мы  предоставляем <br> выбор. Просто  решите,<br> как вам удобней</h2>
+             <img class="salomm" src="./Cloud Computing 1.png" alt="">
+        </div>
+        </div>
+        <div class="salom12">
+            <h1>После отправки SMS на номер сервиса нужная сумма в течение  <br>  суток окажется  на банковском счете или станет <br> доступной практически  моментально через <br> QIWI-кошелек или в любом  из  <br> 9 000 пунктов обслуживания</h1>
+            <img class="salom13" src="./Hand 3 1.png" alt="">
+           
+        </div>
+         <img class="salom15" src="./Design 1.png" alt="">
+         <div class="salom16">
+           <h2>Вход в личный кабинет</h2>
+           <input class="salom17" type="number">
+           <input class="salom18" type="number">
+           <button class="salom19">Войти</button>
+           <button class="salom20">Войти через Госуслуги</button>
+         </div>
+          <div class="salom11">
+        <div class="salom9">
+                    <h2>Среднее время обработки <br> заявки — всего 7 минут</h2>
+            <img class="salom" src="./Design 2.png" alt="">
+        </div>
+        <div class="salom10">
+            <h2>Возможность продлевать заём  <br>неограниченное количество раз</h2>
+             <img class="salomm" src="./Calendar 1 (1).png" alt="">
+        </div>
+        </div>
+        <div class="salom21">
+            <h2 class="salom22">День зарплаты еще не скоро? Мы можем подождать! <br> Просто оплатите проценты по займу, и он <br> автоматически продлится ещё на 21 день</h2>
+            <img class="salom23" src="./Hand 3 2.png" alt="">
+            <img class="salom24" src="./Design 3.png" alt="">
+        </div>
+            <div class="salom11">
+        <div class="salom9">
+            <h2>«Креатив» работает дистанционно <br> по всей России, поэтому получение <br> займа возможно в любое время <br> в любом месте</h2>
+            <img class="salom" src="./Locations 1.png" alt="">
+        </div>
+        <div class="salom10">
+            <h2>Максимально простая схема <br> получения и возврата займа без <br> залога и поручителей</h2>
+             <img class="salomm" src="./Hand 3 3.png" alt="">
+        </div>
+        </div>
+        <div class="salom30">
+            <h1 class="salom32">Возникли вопросы?</h1>
+            <h2 class="salom31">Наши консультанты вам помогут, просто <br> позвоните — +7 (495) 115-50-95</h2>
+            <img class="salom33" src="./Frame 355.png" alt="">
+        </div>
+        <footer class="text120">
+    <div class="text121">
+      
+      <div class="text122">
+       <img class="text123" src="./Logo (8).png" alt=" ">
+        <p class="text124">Createx Online School is a leader in online studying. We have lots of courses and programs from the main market experts.</p>
+             <div class="text130">
+        <h3 class="text128">SIGN UP TO OUR NEWSLETTER</h3>
+        <div class="text131">
+          <input type="text" placeholder="Email address" class="text132">
+          <button class="text133">Subscribe</button>
+        </div>
+        <p class="text134"> info@monetavkarmane.ru</p>
+      </div>
+      </div>
+
+      <div class="text127">
+       
+        <div class="text129">Правила предоставления займов</div>
+        <div class="text129">Свидетельство МФО</div>
+        <div class="text129">Образец заявления на микрозайм</div>
+        <div class="text129">Политика по персональным данным</div>
+        <div class="text129">Contacts</div>
+      </div>
+
+      <div class="text127">
+ 
+        <div class="text129">Lorem ipsum dolor sit amet.</div>
+        <div class="text129">Lorem ipsum dolor sit amet.</div>
+        <div class="text129"> Ответы на вопросы</div>   
+        <div class="text129">Design</div>
+        <div class="text129">Development</div>
+      </div>
+    </div>
+  </footer>
+<div class="salom35">
+    <h3>OOO MMR«KRT тив» является членом IMM «Альянс»  20.10.2021 . <br> под номером 1428 ООО СРО «Альянс» местонахождение: Москва, ул. Сущёвская,</h3>
+    <h3>Сайт OOO <br> «Альянс»</h3>
+    <h3>Разработано в <br> KRUGLOV STUDIO</h3>
+</div>
+</body> 
+</html>
